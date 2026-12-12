@@ -1,5 +1,13 @@
 # Changelog
 
+## [5.1.3](https://github.com/sathinduga/obsidian-s3-sync-and-backup/compare/5.1.2...5.1.3) (2026-12-12)
+
+
+### Miscellaneous
+
+* **deps-dev:** bump cross-spawn ([219749f](https://github.com/sathinduga/obsidian-s3-sync-and-backup/commit/219749f6b85c1aaa43218e5763795a615c178062))
+* **deps-dev:** bump cross-spawn from 7.0.6 to 7.1.2 in the npm_and_yarn group across 1 directory ([1f980f1](https://github.com/sathinduga/obsidian-s3-sync-and-backup/commit/1f980f14269b6efd24449cf2e2b58928d66250eb))
+
 ## [5.1.2](https://github.com/sathinduga/obsidian-s3-sync-and-backup/compare/5.1.1...5.1.2) (2026-11-23)
 
 
